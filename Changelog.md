@@ -9,7 +9,7 @@
 - Look&Feel general del chart
 
 #### Deprecated
-- Filtro de búsqueda por usuario será reemplazado por un filtro de búsqueda por grupo de usuarios.
+- Servicio REST de búsqueda por grupo de usuarios
 
 #### Remove
 - Opción de menú estadísticas
