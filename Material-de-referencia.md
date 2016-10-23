@@ -1,6 +1,6 @@
 # Commit Message
 
-- **En el summary de los commit message debería tener el número de issue (#xxx) al que están asociados los cambios que "pusheamos"** 
+- **El summary de los commit message debería tener el número de issue (#xxx) al que están asociados los cambios que "pusheamos"** 
 - [The seven rules of a great git commit message](http://chris.beams.io/posts/git-commit/)
   1. Separate subject from body with a blank line
   2. Limit the subject line to 50 characters
