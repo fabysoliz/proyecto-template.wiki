@@ -1,6 +1,6 @@
 # Commit Message
 
-- **El summary de los commit message deben tener el número de issue (#xxx) al que están asociados los cambios que "pusheamos"**
+- **El summary de los commit message debe tener el número de issue (#xxx) al que están asociados los cambios que "pusheamos"**
 - Los commit deben ser atómicos 
 - [The seven rules of a great git commit message](http://chris.beams.io/posts/git-commit/)
   1. Separate subject from body with a blank line
