@@ -20,7 +20,7 @@
 
 # CHANGELOG
 
-Dentro de cada repositorio existe un archivo CHANGELOG.md que contiene las versiones del proyecto con una pequeña descripción y ordenadas en forma descendente. 
+En la raíz de cada repositorio debe existir un archivo CHANGELOG.md que contiene las versiones del proyecto con una pequeña descripción y ordenadas en forma descendente. 
 
 _Cabe aclarar que github tiene una sección para documentar los release pero genera las notas automáticamente por cada tag que existe en el repositorio y un tag, en los proyecto, no es necesariamente un release. Además, estas notas no pueden ser migradas a otro repositorio (en el futuro) porque no se encuentran dentro del versionado de archivos y no se pueden exportar._
 
